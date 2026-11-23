@@ -3,74 +3,193 @@
   "id": "2026-W47",
   "week_start": "2026-11-16",
   "week_end": "2026-11-22",
-  "generated_at": "2026-11-18T13:03:12.971027858+08:00",
+  "generated_at": "2026-11-23T13:56:11.41868701+08:00",
   "opml": "https://raw.githubusercontent.com/NoSugarCoffee/rss-feeds/main/feeds.opml",
   "groups": [
     {
       "category": "Blogs",
       "items": [
         {
+          "title": "A deep dive into Clairic",
+          "url": "https://flaviocopes.com/clairic/",
+          "source": "Flavio Copes",
+          "published_at": "2026-11-22T19:00:00+08:00",
+          "summary_zh": "介绍如何用部署在 Cloudflare Workers AI 上的 Clairic 从文本、截图和 PDF 中提取带类型的值，并演示如何构建 Worker 及校验模型答案。"
+        },
+        {
+          "title": "A deep dive into Inkling 2 Mini",
+          "url": "https://flaviocopes.com/inkling-2-mini/",
+          "source": "Flavio Copes",
+          "published_at": "2026-11-22T16:00:00+08:00",
+          "summary_zh": "演示在 Apple 芯片 Mac 上通过 Ollama 本地运行 Inkling 2 Mini 并发送截图请求，测量本地推理耗时，同时解析这种循环复用层的 transformer 架构。"
+        },
+        {
+          "title": "Resend: the email API I use for my sites, my apps and my AI agents",
+          "url": "https://flaviocopes.com/resend/",
+          "source": "Flavio Copes",
+          "published_at": "2026-11-21T16:00:00+08:00",
+          "summary_zh": "分享作者在网站、应用和 AI 智能体中使用 Resend 邮件 API 发送登录链接与表单邮件的经验，并介绍如何借助其 MCP 服务器、CLI 和 skills 让智能体具备发邮件能力。"
+        },
+        {
+          "title": "Turn on automatic security updates on your VPS (and decide about auto-reboot)",
+          "url": "https://flaviocopes.com/unattended-upgrades/",
+          "source": "Flavio Copes",
+          "published_at": "2026-11-21T16:00:00+08:00",
+          "summary_zh": "讲解如何在 Ubuntu/Debian 的 VPS 上配置 unattended-upgrades 实现自动安全更新，涵盖仅安全更新与全部更新的取舍、自动重启、needrestart、第三方仓库及日志告警等细节。"
+        },
+        {
+          "title": "Finishing is a skill",
+          "url": "https://flaviocopes.com/finishing/",
+          "source": "Flavio Copes",
+          "published_at": "2026-11-21T15:00:00+08:00",
+          "summary_zh": "作者分享自己的做事方法论：项目有三种状态、发布即视为版本一、七天法则、多做小实验，以及删除或自动化某件事同样算作完成。"
+        },
+        {
+          "title": "Fragments: November 20",
+          "url": "https://martinfowler.com/fragments/2026-11-20.html",
+          "source": "Martin Fowler",
+          "published_at": "2026-11-21T02:38:00+08:00",
+          "summary_zh": "一项覆盖 465 个开源 PR、三种 LLM 与五代理审查修复流程的实验显示，代码健康度差的仓库会让 AI 代理的审查成本高出约 22%–35%，复杂方法与复杂条件是主要推手，再次印证整洁代码在智能体工程中的价值。"
+        },
+        {
+          "title": "How to thrive in the agentic AI era",
+          "url": "https://flaviocopes.com/thrive-agentic-ai/",
+          "source": "Flavio Copes",
+          "published_at": "2026-11-20T18:00:00+08:00",
+          "summary_zh": "探讨智能体时代生产成本骤降后，判断力、信任感和对'完成'的定义成为新的稀缺资源，及其对开发者、专业人士和小企业主的启示。"
+        },
+        {
+          "title": "Cloudflare Browser Run: headless Chrome for AI agents and web apps",
+          "url": "https://flaviocopes.com/cloudflare-browser-run/",
+          "source": "Flavio Copes",
+          "published_at": "2026-11-20T16:20:00+08:00",
+          "summary_zh": "介绍 Cloudflare Browser Run 提供的无头 Chrome 服务解决了什么问题，以及如何通过 Quick Actions、Puppeteer 会话、CDP 和 MCP 供 AI 智能体与 Web 应用调用。"
+        },
+        {
+          "title": "AI model names explained: Luna, Haiku, Hydrogen and the rest",
+          "url": "https://flaviocopes.com/ai-model-names/",
+          "source": "Flavio Copes",
+          "published_at": "2026-11-20T16:08:00+08:00",
+          "summary_zh": "解读 OpenAI、Anthropic 和 Google 按尺寸命名 AI 模型的规律，说明各代号对应的小中大规格、ID 含义以及版本演进方式。"
+        },
+        {
+          "title": "Ruby2Shell (CVE-2026-132825): find vulnerable Ruby across your repos",
+          "url": "https://sourcegraph.com/blog/ruby2shell-cve-2026-132825-find-vulnerable-ruby",
+          "source": "Sourcegraph Blog",
+          "published_at": "2026-11-20T08:00:00+08:00",
+          "summary_zh": "介绍 Ruby2Shell 漏洞（CVE-2026-132825）：默认配置的 Rails 和经典 Sinatra 应用无需认证即可被攻击，并指导如何在代码库中排查受影响的 Ruby 运行时并升级到 3.3.14、3.4.13 或 4.0.10。"
+        },
+        {
+          "title": "Give your coding agent its own Docker Engine",
+          "url": "https://flaviocopes.com/docker-coding-agent/",
+          "source": "Flavio Copes",
+          "published_at": "2026-11-20T05:03:00+08:00",
+          "summary_zh": "探讨 Docker 的新方向对编码智能体的意义，说明给智能体配备独立 Docker Engine 如何用于测试 Postgres 迁移和审查基础设施变更等场景。"
+        },
+        {
+          "title": "How Vercel Board can be useful for coding agents",
+          "url": "https://flaviocopes.com/vercel-board/",
+          "source": "Flavio Copes",
+          "published_at": "2026-11-20T05:00:00+08:00",
+          "summary_zh": "讲解编码智能体如何在 Vercel Board 上认领任务、恢复过期租约并互相交接工作，配有本地示例和两张图示。"
+        },
+        {
+          "title": "Gemini 4 Neon: I tested it against Opus 5.5",
+          "url": "https://flaviocopes.com/gemini-4-neon/",
+          "source": "Flavio Copes",
+          "published_at": "2026-11-19T15:45:00+08:00",
+          "summary_zh": "作者在编码、写作和 10 万 token 长文检索等任务上实测 Gemini 4 Neon，并与 Opus 5.5 及 Gemini 4 Carbon 对比表现与真实成本。"
+        },
+        {
+          "title": "We’re lowering credit costs: The same credits get you 40% more Deep Search and 3.5X as many Code Finder calls",
+          "url": "https://sourcegraph.com/blog/credit-pricing-update",
+          "source": "Sourcegraph Blog",
+          "published_at": "2026-11-19T08:00:00+08:00",
+          "summary_zh": "Sourcegraph 宣布自 11 月 19 日起下调积分消耗：Deep Search 降至 50 积分，经 MCP 调用的 Code Finder 降至 3 积分，Smart Hovers 转为免费。"
+        },
+        {
+          "title": "Data Contracts",
+          "url": "https://martinfowler.com/articles/data-contracts.html",
+          "source": "Martin Fowler",
+          "published_at": "2026-11-18T22:02:00+08:00",
+          "summary_zh": "Simon Harrer 与 Arif Wider 系统讲解数据契约：借鉴 API 设计思路为数据集定义明确的内容与保证，从而提升大规模数据体系的健壮性，并为人与 AI 代理提供可信赖的元数据。"
+        },
+        {
+          "title": "How to use Code Mode in Claude Code",
+          "url": "https://flaviocopes.com/claude-code-code-mode/",
+          "source": "Flavio Copes",
+          "published_at": "2026-11-18T16:00:00+08:00",
+          "summary_zh": "介绍 Claude Code 的 Code Mode 如何通过生成 JavaScript 来串联工具调用并在后台执行长任务，并分享在真实项目中的试用体验。"
+        },
+        {
+          "title": "Java4Shell (CVE-2026-114938): how to find every vulnerable JDK across your repos and servers",
+          "url": "https://sourcegraph.com/blog/java4shell-cve-2026-114938-find-vulnerable-jdk",
+          "source": "Sourcegraph Blog",
+          "published_at": "2026-11-18T08:00:00+08:00",
+          "summary_zh": "讲解 Java4Shell 漏洞（CVE-2026-114938）仅影响运行于 AVX-512 x86 CPU 的 Java 17+，并提供在代码与基础设施中定位所有暴露 JDK 并在不破坏 ARM 环境下完成修复的方法。"
+        },
+        {
           "title": "How to use GitHub Copilot CLI: a complete tutorial",
           "url": "https://flaviocopes.com/copilot-cli/",
           "source": "Flavio Copes",
           "published_at": "2026-11-18T02:36:00+08:00",
-          "summary_zh": "【stub】文章《How to use GitHub Copilot CLI: a complete tutorial》来自Flavio Copes，摘要待生成。"
+          "summary_zh": "一篇 GitHub Copilot CLI 实战教程，从安装登录、权限控制、变更审查、运行测试，到上下文管理及技能与 MCP 工具扩展逐步讲解。"
         },
         {
           "title": "How to use GPT-6.2 Astra and Sol in Codex and the API",
           "url": "https://flaviocopes.com/gpt-6-2/",
           "source": "Flavio Copes",
           "published_at": "2026-11-18T02:30:00+08:00",
-          "summary_zh": "【stub】文章《How to use GPT-6.2 Astra and Sol in Codex and the API》来自Flavio Copes，摘要待生成。"
+          "summary_zh": "讲解如何在 Codex 和 API 中选用 GPT-6.2 的 Astra 与 Sol 两档模型，对比真实代码审查效果，并用 OpenAI Responses API 保留会话历史。"
         },
         {
           "title": "Deterministic Simulation Testing",
           "url": "https://martinfowler.com/articles/deterministic-simulation-testing.html",
           "source": "Martin Fowler",
           "published_at": "2026-11-17T22:33:00+08:00",
-          "summary_zh": "【stub】文章《Deterministic Simulation Testing》来自Martin Fowler，摘要待生成。"
+          "summary_zh": "Unmesh Joshi 在 Martin Fowler 网站介绍确定性仿真测试：用模拟组件替换真实时钟、网络和存储，使分布式系统的故障与延迟场景可复现，并以仲裁键值存储和 Java 实现 Tickloom 为例讲解。"
         },
         {
           "title": "A deep dive into ChatGPT Sites",
           "url": "https://flaviocopes.com/chatgpt-sites/",
           "source": "Flavio Copes",
           "published_at": "2026-11-17T17:00:00+08:00",
-          "summary_zh": "【stub】文章《A deep dive into ChatGPT Sites》来自Flavio Copes，摘要待生成。"
+          "summary_zh": "深入解析 ChatGPT Sites 如何把一句提示变成可托管的网站或小型 Web 应用，涵盖使用步骤、底层机制、托管费用与限制。"
         },
         {
           "title": "How to use OpenCode Browse",
           "url": "https://flaviocopes.com/opencode-browse/",
           "source": "Flavio Copes",
           "published_at": "2026-11-17T16:45:00+08:00",
-          "summary_zh": "【stub】文章《How to use OpenCode Browse》来自Flavio Copes，摘要待生成。"
+          "summary_zh": "介绍 OpenCode Browse 如何借助 MCP 服务器和浏览器扩展让编码代理直接操控真实的 Chrome，并实测标签页交接、借出等用法及其局限。"
         },
         {
           "title": "Why large monorepos need code search, especially with AI coding agents",
           "url": "https://sourcegraph.com/blog/monorepo-code-search-ai-coding-agents",
           "source": "Sourcegraph Blog",
           "published_at": "2026-11-17T08:00:00+08:00",
-          "summary_zh": "【stub】文章《Why large monorepos need code search, especially with AI coding agents》来自Sourcegraph Blog，摘要待生成。"
+          "summary_zh": "论证大型 monorepo 亟需代码搜索与精准导航，因为本地工具、稀疏检出和 AI 编程智能体往往只能看到代码库的一小部分。"
         },
         {
           "title": "A deep dive into ChatGPT Wallet",
           "url": "https://flaviocopes.com/chatgpt-wallet/",
           "source": "Flavio Copes",
           "published_at": "2026-11-17T01:10:00+08:00",
-          "summary_zh": "【stub】文章《A deep dive into ChatGPT Wallet》来自Flavio Copes，摘要待生成。"
+          "summary_zh": "解析 ChatGPT Wallet 用一次性令牌替代真实卡号完成支付的机制，说明绑卡、授权购买、安全注意事项及网站如何接入。"
         },
         {
           "title": "AI is eroding my coding skills, and I don't care",
           "url": "https://flaviocopes.com/ai-eroding-coding-skills/",
           "source": "Flavio Copes",
           "published_at": "2026-11-17T00:00:00+08:00",
-          "summary_zh": "【stub】文章《AI is eroding my coding skills, and I don't care》来自Flavio Copes，摘要待生成。"
+          "summary_zh": "针对 Syntax 调查中 63% 开发者自认编码能力退化的现象，作者坦言自己也受影响，但解释了为何并不担心以及他刻意保留哪些技能。"
         },
         {
           "title": "AI writes the code. Engineers still have to understand it.",
           "url": "https://sourcegraph.com/blog/big-code-report-2026",
           "source": "Sourcegraph Blog",
           "published_at": "2026-11-16T08:00:00+08:00",
-          "summary_zh": "【stub】文章《AI writes the code. Engineers still have to understand it.》来自Sourcegraph Blog，摘要待生成。"
+          "summary_zh": "Sourcegraph 发布 2026 年 Big Code 报告，基于对 1028 名软件开发相关人员的调查，探讨 AI 编写代码比例上升后团队如何理解、审查和修改大型代码库。"
         }
       ]
     },
@@ -78,15 +197,21 @@
       "category": "Labs",
       "items": [
         {
+          "title": "Claude solves two open problems in the physics of black holes",
+          "url": "https://www.anthropic.com/research/claude-black-hole-physics",
+          "source": "Anthropic Research",
+          "published_at": "2026-11-17T08:00:00+08:00",
+          "summary_zh": "Anthropic 宣布 Claude 解决了理论物理领域的两个开放性问题，均涉及黑洞与量子引力理论的探索。"
+        },
+        {
           "title": "Updating our coordinated vulnerability disclosure policy timelines",
           "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines",
           "source": "Anthropic Research",
           "published_at": "2026-11-16T08:00:00+08:00",
-          "summary_zh": "【stub】文章《Updating our coordinated vulnerability disclosure policy timelines》来自Anthropic Research，摘要待生成。"
+          "summary_zh": "Anthropic 调整协调漏洞披露政策：高危与严重级别漏洞的披露窗口从 90 天缩短至 30 天，其余级别缩短至 45 天。"
         }
       ]
     }
   ],
-  "failed_feeds": [],
-  "summary_mode": "stub"
+  "failed_feeds": []
 }
