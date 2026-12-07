@@ -1,0 +1,287 @@
+{
+  "schema": "rss-weekly/1",
+  "id": "2026-W49",
+  "week_start": "2026-11-30",
+  "week_end": "2026-12-06",
+  "generated_at": "2026-12-07T14:28:35.894060719+08:00",
+  "opml": "https://raw.githubusercontent.com/NoSugarCoffee/rss-feeds/main/feeds.opml",
+  "groups": [
+    {
+      "category": "Blogs",
+      "items": [
+        {
+          "title": "Splitting a coding task across models cost me more than using one",
+          "url": "https://flaviocopes.com/one-model-for-everything/",
+          "source": "Flavio Copes",
+          "published_at": "2026-12-06T22:00:00+08:00",
+          "summary_zh": "作者在两个真实编码任务上实测发现，把工作拆分给大小模型“省钱”的做法反而成本更高，全程只用一个模型每次都更划算。"
+        },
+        {
+          "title": "How to use Deadbolt, a peer-to-peer password manager in Rust",
+          "url": "https://flaviocopes.com/deadbolt/",
+          "source": "Flavio Copes",
+          "published_at": "2026-12-06T19:00:00+08:00",
+          "summary_zh": "介绍用 Rust 编写的点对点密码管理器 Deadbolt：在 macOS/Linux 上安装后通过 iroh 配对设备、无需云账号即可代理执行含密钥的命令、发送一次性链接，并支持经 MCP 接入 AI 代理。"
+        },
+        {
+          "title": "How to run Google Antigravity inside OpenBot safely",
+          "url": "https://flaviocopes.com/openbot-antigravity/",
+          "source": "Flavio Copes",
+          "published_at": "2026-12-06T17:20:00+08:00",
+          "summary_zh": "讲解如何在 OpenBot 中经 ACP 安全运行 Google Antigravity 而不违反服务条款，包括将无人值守流程切换到 Gemini API 密钥，以及用 openbot-cli 或 webhook 触发代理。"
+        },
+        {
+          "title": "How to load agent tools on demand with the Gemini API",
+          "url": "https://flaviocopes.com/gemini-dynamic-tool-retrieval/",
+          "source": "Flavio Copes",
+          "published_at": "2026-12-06T17:00:00+08:00",
+          "summary_zh": "针对代理工具过多导致每轮对话都发送全部 JSON schema 浪费 token 的问题，介绍并实测 Gemini 内置 tool_search 与客户端侧 Decisions API 过滤的按需加载方案（覆盖 50 个真实工具）。"
+        },
+        {
+          "title": "How to share one OpenBot computer across your house from a Mac",
+          "url": "https://flaviocopes.com/openbot-shared-mac/",
+          "source": "Flavio Copes",
+          "published_at": "2026-12-06T16:50:00+08:00",
+          "summary_zh": "介绍把 OpenBot 部署在一台常开的 Mac 上，让家人共享同一套 AI 服务、浏览器登录和工具配置，避免各自重复搭建环境。"
+        },
+        {
+          "title": "Sandboxing and permission policies for AI coding agents",
+          "url": "https://flaviocopes.com/agent-sandboxing-permissions/",
+          "source": "Flavio Copes",
+          "published_at": "2026-12-06T16:00:00+08:00",
+          "summary_zh": "解释 shell 黑名单和审批弹窗为何拦不住 AI 编码代理，并对比 macOS Seatbelt、Docker 与 microVM 等隔离方案，附五项实时边界探测实验。"
+        },
+        {
+          "title": "How to build native TypeScript terminal apps with tui",
+          "url": "https://flaviocopes.com/tui/",
+          "source": "Flavio Copes",
+          "published_at": "2026-12-06T15:00:00+08:00",
+          "summary_zh": "展示如何通过向编码代理下提示，用 Vercel Labs 的 tui 库构建精致的原生 TypeScript 终端应用，提供六个“提示到截图”的实例并涉及 MCP 与 scriptc。"
+        },
+        {
+          "title": "Please excuse our mess",
+          "url": "https://dave.cheney.net/2026/12/06/please-excuse-our-mess",
+          "source": "Dave Cheney",
+          "published_at": "2026-12-06T09:00:00+08:00",
+          "summary_zh": "作者以“施工中”作比喻谈技术栈迁移：虽然远离 PHP 的最佳时机是 2010 年，但现在动手仍是次优选择，为时未晚。"
+        },
+        {
+          "title": "A deep dive into Qwen4-35B-A3B",
+          "url": "https://flaviocopes.com/qwen4-35b-a3b/",
+          "source": "Flavio Copes",
+          "published_at": "2026-12-06T02:00:00+08:00",
+          "summary_zh": "在 Apple Silicon Mac 上用 Ollama 本地运行阿里 Qwen4-35B-A3B 的深度评测：实测速度、内存、编码、视觉与工具调用表现，并解析其混合 1M 上下文架构与 SSD n-gram 表的原理。"
+        },
+        {
+          "title": "Every framework should ship agent skills",
+          "url": "https://flaviocopes.com/framework-agent-skills/",
+          "source": "Flavio Copes",
+          "published_at": "2026-12-06T00:00:00+08:00",
+          "summary_zh": "以 Astro 7 仅附带含网页链接的 AGENTS.md、而 Laravel Go 已内置 8 个 Agent Skills 为例，主张所有框架都应随包提供面向 AI 代理的技能与本地文档。"
+        },
+        {
+          "title": "Fragments: December  5",
+          "url": "https://martinfowler.com/fragments/2026-12-05.html",
+          "source": "Martin Fowler",
+          "published_at": "2026-12-05T22:40:00+08:00",
+          "summary_zh": "作者在旅日随笔中转发并认同 Henry Farrell 的文章，评论黄仁勋与 Nvidia 风波，指出硅谷逃避问责或将为此付出代价。"
+        },
+        {
+          "title": "Running cloud GPUs with Google AI Ultra",
+          "url": "https://flaviocopes.com/google-ai-ultra-gpus/",
+          "source": "Flavio Copes",
+          "published_at": "2026-12-05T22:00:00+08:00",
+          "summary_zh": "介绍 Google AI Ultra 订阅附带的 Colab 算力与云额度能跑哪些 GPU，以及 24 小时会话限制和从终端驱动云端 GPU 的方法。"
+        },
+        {
+          "title": "How to enable post-quantum SSH key exchange on macOS",
+          "url": "https://flaviocopes.com/macos-ssh-post-quantum/",
+          "source": "Flavio Copes",
+          "published_at": "2026-12-05T19:00:00+08:00",
+          "summary_zh": "解释 macOS 的 SSH 为何默认仍用经典椭圆曲线，并演示如何在 ~/.ssh/config 中启用 ML-KEM 后量子密钥交换。"
+        },
+        {
+          "title": "A deep dive into Gemini Notebooks",
+          "url": "https://flaviocopes.com/gemini-notebooks/",
+          "source": "Flavio Copes",
+          "published_at": "2026-12-05T17:00:00+08:00",
+          "summary_zh": "全面上手 Gemini Notebooks，覆盖来源管理、自动标注、Fast Research、引用定位、八种 Studio 格式与分享权限等实际工作流。"
+        },
+        {
+          "title": "MCP vs direct API integrations (and CLIs): when each one wins",
+          "url": "https://flaviocopes.com/mcp-vs-direct-api/",
+          "source": "Flavio Copes",
+          "published_at": "2026-12-05T16:00:00+08:00",
+          "summary_zh": "以延迟和 token 实测对比 MCP 服务器、直连 HTTP API 与本地 CLI 三种集成方式，并给出选型决策指南。"
+        },
+        {
+          "title": "AI is eroding my coding skills and I don't care. For beginners I do",
+          "url": "https://flaviocopes.com/ai-eroding-skills-beginners/",
+          "source": "Flavio Copes",
+          "published_at": "2026-12-05T15:00:00+08:00",
+          "summary_zh": "作者认为 AI 侵蚀自己已有根基的编码能力无伤大雅，但提醒想成为专业开发者的初学者不能跳过基本功的学习。"
+        },
+        {
+          "title": "Generate 15-second videos with Gemini Omni 1.2 Flash",
+          "url": "https://flaviocopes.com/gemini-omni-1-2-flash/",
+          "source": "Flavio Copes",
+          "published_at": "2026-12-04T22:00:00+08:00",
+          "summary_zh": "介绍通过 Gemini API 的 Interactions 接口用 Omni 1.2 Flash 生成带音频的 15 秒短视频，且成本低于上一代模型。"
+        },
+        {
+          "title": "Self-hosting Durable Objects with workerd",
+          "url": "https://flaviocopes.com/self-host-durable-objects/",
+          "source": "Flavio Copes",
+          "published_at": "2026-12-04T16:00:00+08:00",
+          "summary_zh": "讲解如何用 workerd、wrangler 配置、Docker 和一个 S3 兼容存储桶，在自己的机器上搭建 Durable Objects 集群。"
+        },
+        {
+          "title": "Tool schemas and stopping conditions for reliable agent loops",
+          "url": "https://flaviocopes.com/tool-schemas-stopping-conditions/",
+          "source": "Flavio Copes",
+          "published_at": "2026-12-04T16:00:00+08:00",
+          "summary_zh": "说明收紧 JSON 工具 schema 可将智能体循环的轮次与 token 消耗减半，并列出生产级智能体必备的五种确定性停止条件。"
+        },
+        {
+          "title": "Rex vs Herdr: comparing two terminal servers for coding agents",
+          "url": "https://flaviocopes.com/rex-vs-herdr/",
+          "source": "Flavio Copes",
+          "published_at": "2026-12-04T06:45:00+08:00",
+          "summary_zh": "从客户端-服务器架构、桌面与移动端应用、会话恢复、CLI 自动化和远程服务器支持等维度对比 Rex 与 Herdr 两款面向编码智能体的终端服务器。"
+        },
+        {
+          "title": "Turn AI-generated Three.js into 3D and AR with Google's Three-Live",
+          "url": "https://flaviocopes.com/three-live-ai-generated-3d/",
+          "source": "Flavio Copes",
+          "published_at": "2026-12-03T22:00:00+08:00",
+          "summary_zh": "介绍 Google 的 Three-Live 如何将 LLM 生成的 Three.js 脚本沙箱化并编译为 glTF 和 USDZ，在网页、Android 与 iOS 上呈现 3D 和 AR 效果。"
+        },
+        {
+          "title": "Prompt injection and jailbreaks: how attacks work and what actually stops them",
+          "url": "https://flaviocopes.com/prompt-injection-jailbreaks/",
+          "source": "Flavio Copes",
+          "published_at": "2026-12-03T16:00:00+08:00",
+          "summary_zh": "讲解提示注入与越狱攻击的原理，通过在 gpt-4.1-mini 上对五个投毒文件的实际演示展示攻击过程，并给出能阻止数据泄露的代码防护边界。"
+        },
+        {
+          "title": "The complete guide to Laravel Go",
+          "url": "https://flaviocopes.com/laravel-go/",
+          "source": "Flavio Copes",
+          "published_at": "2026-12-03T14:10:00+08:00",
+          "summary_zh": "Laravel Go 完整教程，基于 Go 1.27 和 net/http 构建真实项目，覆盖验证、队列、工作流、Reverb、Inertia v3、测试及性能基准等开发全流程。"
+        },
+        {
+          "title": "Your MCP server has a user experience",
+          "url": "https://sourcegraph.com/blog/your-mcp-server-has-a-user-experience",
+          "source": "Sourcegraph Blog",
+          "published_at": "2026-12-03T08:00:00+08:00",
+          "summary_zh": "Sourcegraph 从用户提问、遗留的未完成工作以及中止智能体的行为等反馈中，总结出构建可放心托付的 MCP 工具的体验设计经验。"
+        },
+        {
+          "title": "Run only the tests your change touches with Vitest --changed",
+          "url": "https://flaviocopes.com/vitest-changed/",
+          "source": "Flavio Copes",
+          "published_at": "2026-12-02T22:00:00+08:00",
+          "summary_zh": "介绍如何用 vitest --changed 和 related 命令只运行受代码改动影响的测试文件，并展示在本地、pre-commit 钩子、CI 和编程代理中的用法。"
+        },
+        {
+          "title": "Open-weight vs proprietary models: architecture, benchmarks, and cost tradeoffs",
+          "url": "https://flaviocopes.com/open-weight-vs-proprietary-models/",
+          "source": "Flavio Copes",
+          "published_at": "2026-12-02T16:00:00+08:00",
+          "summary_zh": "对比闭源 API、托管开源权重 API 与自建 GPU 三种方案，结合实测流式测试、许可证陷阱和真实 GPU 月度成本计算，帮助开发者做出选型决策。"
+        },
+        {
+          "title": "The Rust Handbook: from ownership to async CLIs and Axum web backends",
+          "url": "https://flaviocopes.com/rust/",
+          "source": "Flavio Copes",
+          "published_at": "2026-12-02T15:30:00+08:00",
+          "summary_zh": "从零系统讲解现代 Rust，涵盖所有权、生命周期、并发、宏与异步 Tokio，直到用 clap、reqwest 构建命令行工具和用 Axum + SQLite 搭建生产级 Web API。"
+        },
+        {
+          "title": "Amazon Ergo: what it is, how it compares to other AI models, and how to use it",
+          "url": "https://flaviocopes.com/amazon-ergo/",
+          "source": "Flavio Copes",
+          "published_at": "2026-12-02T06:55:00+08:00",
+          "summary_zh": "介绍 Amazon 的 1.1T 参数开源权重编程模型 Ergo，解析其 MoE 架构原理、速度与定价对比，并说明如何接入代码和编程代理中使用。"
+        },
+        {
+          "title": "The complete guide to Laravel Rust",
+          "url": "https://flaviocopes.com/laravel-rust/",
+          "source": "Flavio Copes",
+          "published_at": "2026-12-02T05:00:00+08:00",
+          "summary_zh": "Laravel Rust 从零开始的完整指南，通过构建真实运行时间监控项目讲解 Axum、Tokio、类型化模型、队列、持久化工作流、Reverb WebSocket 及部署到 Laravel Cloud。"
+        },
+        {
+          "title": "Scan your repo for leaked secrets with gitleaks before an agent pushes",
+          "url": "https://flaviocopes.com/gitleaks/",
+          "source": "Flavio Copes",
+          "published_at": "2026-12-01T22:00:00+08:00",
+          "summary_zh": "讲解如何用 gitleaks 扫描 Git 历史和文件中泄露的 API 密钥，通过自定义配置调优，并用钩子和 CI 在编程代理提交推送前拦截敏感信息。"
+        },
+        {
+          "title": "Token pricing and budgeting for LLM apps and coding agents",
+          "url": "https://flaviocopes.com/llm-token-pricing-budgeting/",
+          "source": "Flavio Copes",
+          "published_at": "2026-12-01T16:00:00+08:00",
+          "summary_zh": "分析 LLM API 账单为何快速膨胀——输出 token 价格、提示缓存、隐藏思考 token 和不断增长的对话历史——并提供一个 Node.js 预算防护方案。"
+        },
+        {
+          "title": "OpenAI says people must stay in control of AI. What does that mean for us?",
+          "url": "https://flaviocopes.com/openai-human-control/",
+          "source": "Flavio Copes",
+          "published_at": "2026-12-01T16:00:00+08:00",
+          "summary_zh": "探讨 OpenAI 关于人类必须掌控 AI 的表态，结合其与 Anthropic 暂停下一代模型开发的背景，分析这对日常使用编程代理的开发者意味着什么。"
+        },
+        {
+          "title": "How to call Google Antigravity (agy -p) as a subagent from Claude Code or Codex",
+          "url": "https://flaviocopes.com/antigravity-subagent/",
+          "source": "Flavio Copes",
+          "published_at": "2026-12-01T15:45:00+08:00",
+          "summary_zh": "介绍如何在不修改 Google agy CLI 的前提下，从 Claude Code 或 Codex 将其作为子代理调用 Gemini 模型，并附实际基准测试与踩坑经验。"
+        },
+        {
+          "title": "Where is RSA hiding in your codebase? A guide to finding it and moving off it",
+          "url": "https://sourcegraph.com/blog/find-and-migrate-rsa-across-your-codebase",
+          "source": "Sourcegraph Blog",
+          "published_at": "2026-11-30T08:00:00+08:00",
+          "summary_zh": "讲解如何在代码库中排查 RSA 的实际使用位置、判断哪些场景需要处理，并给出不破坏客户端的迁移方案。"
+        }
+      ]
+    },
+    {
+      "category": "Labs",
+      "items": [
+        {
+          "title": "Measuring model capabilities for pacing the frontier",
+          "url": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+          "source": "Anthropic Research",
+          "published_at": "2026-12-04T08:00:00+08:00",
+          "summary_zh": "Jared Kaplan 公开 Anthropic 的预训练损失曲线，并探讨以损失指标衡量前沿模型能力进展的优势与局限。"
+        },
+        {
+          "title": "Looking back on the 2026 midterms",
+          "url": "https://www.anthropic.com/research/2026-midterms",
+          "source": "Anthropic Research",
+          "published_at": "2026-12-03T08:00:00+08:00",
+          "summary_zh": "分析 2026 年美国中期选举期间 Claude 的使用情况：选举日约一成美国用户对话涉及政治，且多数是在寻求信息。"
+        },
+        {
+          "title": "Wellbeing and AI use: A study of 2,000 Claude users",
+          "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+          "source": "Anthropic Research",
+          "published_at": "2026-12-02T08:00:00+08:00",
+          "summary_zh": "对约 2000 名 Claude 用户的调研显示，使用 AI 的方式与幸福感的关系比使用频率更为密切。"
+        },
+        {
+          "title": "Finding and fixing an 18-year-old vulnerability in server firmware",
+          "url": "https://www.anthropic.com/research/server-firmware-vulnerability",
+          "source": "Anthropic Research",
+          "published_at": "2026-11-30T08:00:00+08:00",
+          "summary_zh": "讲述 Anthropic 研究团队发现并修复一个已潜伏 18 年的服务器固件安全漏洞的完整过程。"
+        }
+      ]
+    }
+  ],
+  "failed_feeds": []
+}
