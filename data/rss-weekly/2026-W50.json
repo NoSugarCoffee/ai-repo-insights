@@ -1,0 +1,84 @@
+{
+  "schema": "rss-weekly/1",
+  "id": "2026-W50",
+  "week_start": "2026-12-07",
+  "week_end": "2026-12-13",
+  "generated_at": "2026-12-14T20:35:25.708646112+08:00",
+  "opml": "https://raw.githubusercontent.com/NoSugarCoffee/rss-feeds/main/feeds.opml",
+  "groups": [
+    {
+      "category": "Blogs",
+      "items": [
+        {
+          "title": "A Language For Nobody",
+          "url": "https://lucumr.pocoo.org/2026/12/13/a-language-for-nobody/",
+          "source": "Armin Ronacher",
+          "published_at": "2026-12-13T08:00:00+08:00",
+          "summary_zh": "Armin Ronacher 回顾今年关于'为 agent 设计语言'的讨论，认为进展之快已让人来不及亲自设计——如今是 agent 在为 agent 构建语言，生态重心也从 Go 明显转向了 Rust。"
+        },
+        {
+          "title": "Debugging Routers",
+          "url": "https://lucumr.pocoo.org/2026/12/12/debugging-routers/",
+          "source": "Armin Ronacher",
+          "published_at": "2026-12-12T08:00:00+08:00",
+          "summary_zh": "作者分享用终端 AI 工具 Pi 排障的实战经历：它能在远程服务器甚至恢复控制台中运行，并在一分钟内从 ISP 租用的调制解调器里找回了缺失的宽带连接凭据。"
+        },
+        {
+          "title": "NemesIIS (CVE-2026-142748): Which ASP.NET apps should you check first?",
+          "url": "https://sourcegraph.com/blog/dotnet-framework-aspnet-cve-2026-142748-find-affected-apps",
+          "source": "Sourcegraph Blog",
+          "published_at": "2026-12-08T08:00:00+08:00",
+          "summary_zh": "针对 ASP.NET 漏洞 NemesIIS（CVE-2026-142748），文章建议先给受影响主机打上补丁，再利用提供的搜索方法定位需要优先排查的第一方应用。"
+        },
+        {
+          "title": "Avent of TinyGo: //go:inline",
+          "url": "https://dave.cheney.net/2026/12/07/avent-of-tinygo-go-inline",
+          "source": "Dave Cheney",
+          "published_at": "2026-12-07T06:35:40+08:00",
+          "summary_zh": "文章讲解内联为何是让编译器看穿函数边界的关键优化，并分析 TinyGo 借助 LLVM 实现自动内联时，各优化标志与 //go:inline、//go:noinline 编译指示如何影响内联决策。"
+        }
+      ]
+    },
+    {
+      "category": "Labs",
+      "items": [
+        {
+          "title": "Your thoughts on AI, 2026",
+          "url": "https://www.anthropic.com/research/",
+          "source": "Anthropic Research",
+          "published_at": "2026-12-10T08:00:00+08:00",
+          "summary_zh": "Anthropic 于 2026 年 10 月访谈近 50 万人，汇总公众对 AI 的真实期望与诉求。"
+        },
+        {
+          "title": "Understanding the acceleration in AI capabilities",
+          "url": "https://www.anthropic.com/research/acceleration-in-ai-capabilities",
+          "source": "Anthropic Research",
+          "published_at": "2026-12-10T08:00:00+08:00",
+          "summary_zh": "文章分析 AI 能力的加速进步在什么条件下可能延续，以及若持续下去会把世界带向何方。"
+        },
+        {
+          "title": "The political economy of multi-agent governance",
+          "url": "https://www.anthropic.com/research/multi-agent-governance",
+          "source": "Anthropic Research",
+          "published_at": "2026-12-09T08:00:00+08:00",
+          "summary_zh": "文章探讨政治经济学中的经典难题如何映射到大量 AI agent 协同工作时出现的治理问题。"
+        },
+        {
+          "title": "A new dwarf planet, hidden in public data",
+          "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+          "source": "Anthropic Research",
+          "published_at": "2026-12-08T08:00:00+08:00",
+          "summary_zh": "多伦多大学天体物理博士生讲述他如何借助 Claude 在公开望远镜档案数据中发现一颗明亮的新矮行星候选体，与 MIT 团队几乎同时独立找到。"
+        },
+        {
+          "title": "Can coding agents accelerate social science?",
+          "url": "https://www.anthropic.com/research/social-science-rct",
+          "source": "Anthropic Research",
+          "published_at": "2026-12-07T08:00:00+08:00",
+          "summary_zh": "一项随机对照试验让 400 名社会科学家用上 Claude Code：半年后他们启动的实证研究项目比对照组多 14%，但论文的提交与发表数量并未随之增长。"
+        }
+      ]
+    }
+  ],
+  "failed_feeds": []
+}
