@@ -1,6 +1,13 @@
 {
-  "latest_report": "2026-W51",
+  "latest_report": "2026-W52",
   "history": {
+    "0x4m4/hexstrike-ai": {
+      "weeks_in_top": 1,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
+      "first_seen_report": "2026-W52",
+      "first_seen_date": "2026-12-21"
+    },
     "0xplaygrounds/rig": {
       "weeks_in_top": 6,
       "last_seen_report": "2026-W49",
@@ -9,9 +16,9 @@
       "first_seen_date": "2026-02-23"
     },
     "1jehuang/jcode": {
-      "weeks_in_top": 4,
-      "last_seen_report": "2026-07-week30",
-      "last_seen_date": "2026-07-20",
+      "weeks_in_top": 5,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-05-week19",
       "first_seen_date": "2026-05-04"
     },
@@ -23,9 +30,9 @@
       "first_seen_date": "2026-02-07"
     },
     "a2ui-project/a2ui": {
-      "weeks_in_top": 5,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 6,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-W47",
       "first_seen_date": "2026-11-17"
     },
@@ -93,9 +100,9 @@
       "first_seen_date": "2026-03-23"
     },
     "ag-ui-protocol/ag-ui": {
-      "weeks_in_top": 6,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 7,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-11-week47",
       "first_seen_date": "2026-11-16"
     },
@@ -163,9 +170,9 @@
       "first_seen_date": "2026-08-03"
     },
     "ahujasid/mcp-for-blender": {
-      "weeks_in_top": 4,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 5,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-10-week41",
       "first_seen_date": "2026-10-05"
     },
@@ -309,6 +316,13 @@
       "first_seen_report": "2026-04-week16",
       "first_seen_date": "2026-04-13"
     },
+    "anil-matcha/open-skydive": {
+      "weeks_in_top": 1,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
+      "first_seen_report": "2026-W52",
+      "first_seen_date": "2026-12-21"
+    },
     "anjok07/ultimatevocalremovergui": {
       "weeks_in_top": 2,
       "last_seen_report": "2026-W51",
@@ -338,9 +352,9 @@
       "first_seen_date": "2026-06-01"
     },
     "anthropics/skills": {
-      "weeks_in_top": 8,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 9,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-02-week6",
       "first_seen_date": "2026-02-07"
     },
@@ -400,10 +414,17 @@
       "first_seen_report": "2026-09-week37",
       "first_seen_date": "2026-09-07"
     },
+    "ardia-browser/ardia": {
+      "weeks_in_top": 1,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
+      "first_seen_report": "2026-W52",
+      "first_seen_date": "2026-12-21"
+    },
     "armur-ai/pentest-swarm-ai": {
-      "weeks_in_top": 5,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 6,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-10-week42",
       "first_seen_date": "2026-10-12"
     },
@@ -434,6 +455,13 @@
       "last_seen_date": "2026-12-07",
       "first_seen_report": "2026-W50",
       "first_seen_date": "2026-12-07"
+    },
+    "assistant-ui/assistant-ui": {
+      "weeks_in_top": 1,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
+      "first_seen_report": "2026-W52",
+      "first_seen_date": "2026-12-21"
     },
     "astrbotdevs/astrbot": {
       "weeks_in_top": 6,
@@ -485,16 +513,30 @@
       "first_seen_date": "2026-11-23"
     },
     "ayghri/i-have-adhd": {
-      "weeks_in_top": 10,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 11,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-08-week32",
       "first_seen_date": "2026-08-03"
     },
-    "baarai/artex": {
+    "azure/agentbaker": {
       "weeks_in_top": 1,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
+      "first_seen_report": "2026-W52",
+      "first_seen_date": "2026-12-21"
+    },
+    "azure/azure-dev": {
+      "weeks_in_top": 1,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
+      "first_seen_report": "2026-W52",
+      "first_seen_date": "2026-12-21"
+    },
+    "baarai/artex": {
+      "weeks_in_top": 2,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-W51",
       "first_seen_date": "2026-12-14"
     },
@@ -576,16 +618,16 @@
       "first_seen_date": "2026-11-17"
     },
     "bittersecurity/decepticon": {
-      "weeks_in_top": 2,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 3,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-W50",
       "first_seen_date": "2026-12-07"
     },
     "blader/humanizer": {
-      "weeks_in_top": 10,
-      "last_seen_report": "2026-W50",
-      "last_seen_date": "2026-12-07",
+      "weeks_in_top": 11,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-08-week33",
       "first_seen_date": "2026-08-10"
     },
@@ -779,9 +821,9 @@
       "first_seen_date": "2026-07-27"
     },
     "cline/cline": {
-      "weeks_in_top": 2,
-      "last_seen_report": "2026-10-week42",
-      "last_seen_date": "2026-10-12",
+      "weeks_in_top": 3,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-10-week41",
       "first_seen_date": "2026-10-05"
     },
@@ -791,6 +833,13 @@
       "last_seen_date": "2026-03-16",
       "first_seen_report": "2026-02-week9",
       "first_seen_date": "2026-02-23"
+    },
+    "cloudflare/cloudflare-os": {
+      "weeks_in_top": 1,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
+      "first_seen_report": "2026-W52",
+      "first_seen_date": "2026-12-21"
     },
     "cloudflare/computer": {
       "weeks_in_top": 1,
@@ -828,9 +877,9 @@
       "first_seen_date": "2026-02-07"
     },
     "codebuffai/freebuff": {
-      "weeks_in_top": 6,
-      "last_seen_report": "2026-W50",
-      "last_seen_date": "2026-12-07",
+      "weeks_in_top": 7,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-08-week34",
       "first_seen_date": "2026-08-17"
     },
@@ -954,9 +1003,9 @@
       "first_seen_date": "2026-03-16"
     },
     "cube-js/cube": {
-      "weeks_in_top": 4,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 5,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-06-week26",
       "first_seen_date": "2026-06-22"
     },
@@ -1015,6 +1064,13 @@
       "last_seen_date": "2026-12-07",
       "first_seen_report": "2026-W50",
       "first_seen_date": "2026-12-07"
+    },
+    "davidondrej/cloudroom": {
+      "weeks_in_top": 1,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
+      "first_seen_report": "2026-W52",
+      "first_seen_date": "2026-12-21"
     },
     "davila7/claude-code-templates": {
       "weeks_in_top": 4,
@@ -1205,6 +1261,13 @@
       "first_seen_report": "2026-05-week21",
       "first_seen_date": "2026-05-18"
     },
+    "fastrepl/anarlog": {
+      "weeks_in_top": 1,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
+      "first_seen_report": "2026-W52",
+      "first_seen_date": "2026-12-21"
+    },
     "fathah/hermes-desktop": {
       "weeks_in_top": 3,
       "last_seen_report": "2026-06-week26",
@@ -1213,9 +1276,9 @@
       "first_seen_date": "2026-06-08"
     },
     "firecrawl/firecrawl": {
-      "weeks_in_top": 7,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 8,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-04-week16",
       "first_seen_date": "2026-04-13"
     },
@@ -1255,9 +1318,9 @@
       "first_seen_date": "2026-08-31"
     },
     "forcedotcom/sf-skills": {
-      "weeks_in_top": 1,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 2,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-W51",
       "first_seen_date": "2026-12-14"
     },
@@ -1269,9 +1332,9 @@
       "first_seen_date": "2026-05-04"
     },
     "future-agi/future-agi": {
-      "weeks_in_top": 1,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 2,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-W51",
       "first_seen_date": "2026-12-14"
     },
@@ -1290,9 +1353,9 @@
       "first_seen_date": "2026-06-08"
     },
     "garrytan/gstack": {
-      "weeks_in_top": 1,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 2,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-W51",
       "first_seen_date": "2026-12-14"
     },
@@ -1332,9 +1395,9 @@
       "first_seen_date": "2026-10-05"
     },
     "getpaseo/paseo": {
-      "weeks_in_top": 1,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 2,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-W51",
       "first_seen_date": "2026-12-14"
     },
@@ -1381,9 +1444,9 @@
       "first_seen_date": "2026-02-23"
     },
     "google-gemini/gemini-skills": {
-      "weeks_in_top": 2,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 3,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-W50",
       "first_seen_date": "2026-12-07"
     },
@@ -1395,9 +1458,9 @@
       "first_seen_date": "2026-06-29"
     },
     "google-labs-code/stitch-skills": {
-      "weeks_in_top": 6,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 7,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-07-week29",
       "first_seen_date": "2026-07-13"
     },
@@ -1527,6 +1590,13 @@
       "first_seen_report": "2026-05-week21",
       "first_seen_date": "2026-05-18"
     },
+    "helixdb/helix-foundry": {
+      "weeks_in_top": 1,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
+      "first_seen_report": "2026-W52",
+      "first_seen_date": "2026-12-21"
+    },
     "hellodigua/chatlab": {
       "weeks_in_top": 3,
       "last_seen_report": "2026-02-week8",
@@ -1541,17 +1611,24 @@
       "first_seen_report": "2026-11-week46",
       "first_seen_date": "2026-11-09"
     },
+    "herdrdev/herdr-core": {
+      "weeks_in_top": 1,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
+      "first_seen_report": "2026-W52",
+      "first_seen_date": "2026-12-21"
+    },
     "heygen-com/hyperframes": {
-      "weeks_in_top": 15,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 16,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-05-week21",
       "first_seen_date": "2026-05-18"
     },
     "hindsightai/hindsight": {
-      "weeks_in_top": 1,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 2,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-W51",
       "first_seen_date": "2026-12-14"
     },
@@ -1563,9 +1640,9 @@
       "first_seen_date": "2026-04-13"
     },
     "hkuds/cli-anything": {
-      "weeks_in_top": 11,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 12,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-05-week22",
       "first_seen_date": "2026-05-25"
     },
@@ -1577,9 +1654,9 @@
       "first_seen_date": "2026-02-16"
     },
     "hkuds/vibe-trading": {
-      "weeks_in_top": 9,
-      "last_seen_report": "2026-W47",
-      "last_seen_date": "2026-11-17",
+      "weeks_in_top": 10,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-06-week24",
       "first_seen_date": "2026-06-08"
     },
@@ -1780,9 +1857,9 @@
       "first_seen_date": "2026-09-14"
     },
     "jingyaogong/minimind": {
-      "weeks_in_top": 11,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 12,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-03-week14",
       "first_seen_date": "2026-03-30"
     },
@@ -1815,16 +1892,16 @@
       "first_seen_date": "2026-09-14"
     },
     "juliusbrussee/caveman": {
-      "weeks_in_top": 5,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 6,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-W47",
       "first_seen_date": "2026-11-17"
     },
     "jundot/omlx": {
-      "weeks_in_top": 6,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 7,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-05-week20",
       "first_seen_date": "2026-05-11"
     },
@@ -1864,9 +1941,9 @@
       "first_seen_date": "2026-08-31"
     },
     "kajisho5/ffmpeg-skill": {
-      "weeks_in_top": 6,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 7,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-11-week47",
       "first_seen_date": "2026-11-16"
     },
@@ -1913,9 +1990,9 @@
       "first_seen_date": "2026-02-23"
     },
     "keygraphhq/shannon": {
-      "weeks_in_top": 8,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 9,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-02-week6",
       "first_seen_date": "2026-02-07"
     },
@@ -1997,9 +2074,9 @@
       "first_seen_date": "2026-11-17"
     },
     "langbot-app/langbot": {
-      "weeks_in_top": 1,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 2,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-W51",
       "first_seen_date": "2026-12-14"
     },
@@ -2030,6 +2107,13 @@
       "last_seen_date": "2026-06-01",
       "first_seen_report": "2026-05-week19",
       "first_seen_date": "2026-05-04"
+    },
+    "leonxlnx/cinetic": {
+      "weeks_in_top": 1,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
+      "first_seen_report": "2026-W52",
+      "first_seen_date": "2026-12-21"
     },
     "leonxlnx/taste-skill": {
       "weeks_in_top": 5,
@@ -2095,9 +2179,9 @@
       "first_seen_date": "2026-09-21"
     },
     "livekit/agents": {
-      "weeks_in_top": 3,
-      "last_seen_report": "2026-08-week36",
-      "last_seen_date": "2026-08-31",
+      "weeks_in_top": 4,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-08-week33",
       "first_seen_date": "2026-08-10"
     },
@@ -2410,9 +2494,9 @@
       "first_seen_date": "2026-05-11"
     },
     "milvus-io/milvus": {
-      "weeks_in_top": 2,
-      "last_seen_report": "2026-09-week39",
-      "last_seen_date": "2026-09-21",
+      "weeks_in_top": 3,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-06-week27",
       "first_seen_date": "2026-06-29"
     },
@@ -2424,9 +2508,9 @@
       "first_seen_date": "2026-03-02"
     },
     "mistralai/mistral-vibe": {
-      "weeks_in_top": 1,
-      "last_seen_report": "2026-02-week8",
-      "last_seen_date": "2026-02-16",
+      "weeks_in_top": 2,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-02-week8",
       "first_seen_date": "2026-02-16"
     },
@@ -2472,6 +2556,13 @@
       "first_seen_report": "2026-06-week26",
       "first_seen_date": "2026-06-22"
     },
+    "monid-ai/monid": {
+      "weeks_in_top": 1,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
+      "first_seen_report": "2026-W52",
+      "first_seen_date": "2026-12-21"
+    },
     "moonshotai/kimi-cli": {
       "weeks_in_top": 7,
       "last_seen_report": "2026-08-week34",
@@ -2501,9 +2592,9 @@
       "first_seen_date": "2026-12-14"
     },
     "mudler/localai": {
-      "weeks_in_top": 3,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 4,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-02-week7",
       "first_seen_date": "2026-02-09"
     },
@@ -2515,9 +2606,9 @@
       "first_seen_date": "2026-05-25"
     },
     "multica-ai/multica": {
-      "weeks_in_top": 15,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 16,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-04-week16",
       "first_seen_date": "2026-04-13"
     },
@@ -2543,9 +2634,9 @@
       "first_seen_date": "2026-06-08"
     },
     "mvanhorn/last30days-skill": {
-      "weeks_in_top": 16,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 17,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-03-week14",
       "first_seen_date": "2026-03-30"
     },
@@ -2606,9 +2697,9 @@
       "first_seen_date": "2026-06-01"
     },
     "netbirdio/netbird": {
-      "weeks_in_top": 5,
-      "last_seen_report": "2026-W49",
-      "last_seen_date": "2026-11-30",
+      "weeks_in_top": 6,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-11-week46",
       "first_seen_date": "2026-11-09"
     },
@@ -2618,6 +2709,13 @@
       "last_seen_date": "2026-12-14",
       "first_seen_report": "2026-W50",
       "first_seen_date": "2026-12-07"
+    },
+    "netease-youdao/lobsterai": {
+      "weeks_in_top": 1,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
+      "first_seen_report": "2026-W52",
+      "first_seen_date": "2026-12-21"
     },
     "nevamind-ai/memu": {
       "weeks_in_top": 5,
@@ -2634,9 +2732,9 @@
       "first_seen_date": "2026-12-14"
     },
     "nextlevelbuilder/ui-ux-pro-max-skill": {
-      "weeks_in_top": 2,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 3,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-W50",
       "first_seen_date": "2026-12-07"
     },
@@ -2662,23 +2760,23 @@
       "first_seen_date": "2026-05-11"
     },
     "nofxaios/nofx": {
-      "weeks_in_top": 4,
-      "last_seen_report": "2026-04-week17",
-      "last_seen_date": "2026-04-20",
+      "weeks_in_top": 5,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-02-week9",
       "first_seen_date": "2026-02-23"
     },
     "nousresearch/hermes-agent": {
-      "weeks_in_top": 18,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 19,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-03-week11",
       "first_seen_date": "2026-03-09"
     },
     "nousresearch/hermes-agent-self-evolution": {
-      "weeks_in_top": 1,
-      "last_seen_report": "2026-05-week20",
-      "last_seen_date": "2026-05-11",
+      "weeks_in_top": 2,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-05-week20",
       "first_seen_date": "2026-05-11"
     },
@@ -2717,6 +2815,13 @@
       "first_seen_report": "2026-10-week41",
       "first_seen_date": "2026-10-05"
     },
+    "nvidia/physicsnemo": {
+      "weeks_in_top": 1,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
+      "first_seen_report": "2026-W52",
+      "first_seen_date": "2026-12-21"
+    },
     "nvidia/skillevaluator": {
       "weeks_in_top": 2,
       "last_seen_report": "2026-W51",
@@ -2753,9 +2858,9 @@
       "first_seen_date": "2026-06-08"
     },
     "ollama/ollama": {
-      "weeks_in_top": 5,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 6,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-W47",
       "first_seen_date": "2026-11-17"
     },
@@ -2781,9 +2886,9 @@
       "first_seen_date": "2026-02-16"
     },
     "openai/codex": {
-      "weeks_in_top": 34,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 35,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-02-week6",
       "first_seen_date": "2026-02-07"
     },
@@ -2906,6 +3011,13 @@
       "first_seen_report": "2026-09-week40",
       "first_seen_date": "2026-09-28"
     },
+    "pascalorg/editor": {
+      "weeks_in_top": 1,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
+      "first_seen_report": "2026-W52",
+      "first_seen_date": "2026-12-21"
+    },
     "pbakaus/impeccable": {
       "weeks_in_top": 12,
       "last_seen_report": "2026-W50",
@@ -2970,9 +3082,9 @@
       "first_seen_date": "2026-05-25"
     },
     "primeintellect-ai/prime-agent": {
-      "weeks_in_top": 3,
-      "last_seen_report": "2026-09-week37",
-      "last_seen_date": "2026-09-07",
+      "weeks_in_top": 4,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-08-week33",
       "first_seen_date": "2026-08-10"
     },
@@ -3383,9 +3495,9 @@
       "first_seen_date": "2026-09-28"
     },
     "supermemoryai/supermemory": {
-      "weeks_in_top": 11,
-      "last_seen_report": "2026-09-week39",
-      "last_seen_date": "2026-09-21",
+      "weeks_in_top": 12,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-02-week6",
       "first_seen_date": "2026-02-07"
     },
@@ -3439,16 +3551,16 @@
       "first_seen_date": "2026-04-13"
     },
     "tashfeenahmed/freellmapi": {
-      "weeks_in_top": 17,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 18,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-06-week26",
       "first_seen_date": "2026-06-22"
     },
     "tauricresearch/tradingagents": {
-      "weeks_in_top": 20,
-      "last_seen_report": "2026-W50",
-      "last_seen_date": "2026-12-07",
+      "weeks_in_top": 21,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-03-week10",
       "first_seen_date": "2026-03-02"
     },
@@ -3551,9 +3663,9 @@
       "first_seen_date": "2026-09-14"
     },
     "thedotmack/claude-mem": {
-      "weeks_in_top": 9,
-      "last_seen_report": "2026-W49",
-      "last_seen_date": "2026-11-30",
+      "weeks_in_top": 10,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-02-week6",
       "first_seen_date": "2026-02-07"
     },
@@ -3663,9 +3775,9 @@
       "first_seen_date": "2026-02-16"
     },
     "unslothai/unsloth": {
-      "weeks_in_top": 6,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 7,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-08-week34",
       "first_seen_date": "2026-08-17"
     },
@@ -3677,9 +3789,9 @@
       "first_seen_date": "2026-02-07"
     },
     "upstash/context7": {
-      "weeks_in_top": 2,
-      "last_seen_report": "2026-02-week7",
-      "last_seen_date": "2026-02-09",
+      "weeks_in_top": 3,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-02-week6",
       "first_seen_date": "2026-02-07"
     },
@@ -3712,9 +3824,9 @@
       "first_seen_date": "2026-04-27"
     },
     "vectifyai/pageindex": {
-      "weeks_in_top": 12,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 13,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-02-week6",
       "first_seen_date": "2026-02-07"
     },
@@ -3761,9 +3873,9 @@
       "first_seen_date": "2026-09-07"
     },
     "vercel-labs/skills": {
-      "weeks_in_top": 10,
-      "last_seen_report": "2026-W51",
-      "last_seen_date": "2026-12-14",
+      "weeks_in_top": 11,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-03-week12",
       "first_seen_date": "2026-03-16"
     },
@@ -3880,9 +3992,9 @@
       "first_seen_date": "2026-08-10"
     },
     "wshobson/agents": {
-      "weeks_in_top": 7,
-      "last_seen_report": "2026-W49",
-      "last_seen_date": "2026-11-30",
+      "weeks_in_top": 8,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-02-week7",
       "first_seen_date": "2026-02-09"
     },
@@ -3915,9 +4027,9 @@
       "first_seen_date": "2026-05-18"
     },
     "yc-software/qm": {
-      "weeks_in_top": 1,
-      "last_seen_report": "2026-W50",
-      "last_seen_date": "2026-12-07",
+      "weeks_in_top": 2,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-W50",
       "first_seen_date": "2026-12-07"
     },
@@ -3943,9 +4055,9 @@
       "first_seen_date": "2026-11-30"
     },
     "yikart/aitoearn": {
-      "weeks_in_top": 7,
-      "last_seen_report": "2026-06-week26",
-      "last_seen_date": "2026-06-22",
+      "weeks_in_top": 8,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-05-week20",
       "first_seen_date": "2026-05-11"
     },
@@ -4048,9 +4160,9 @@
       "first_seen_date": "2026-09-21"
     },
     "zzet/gortex": {
-      "weeks_in_top": 1,
-      "last_seen_report": "2026-W50",
-      "last_seen_date": "2026-12-07",
+      "weeks_in_top": 2,
+      "last_seen_report": "2026-W52",
+      "last_seen_date": "2026-12-21",
       "first_seen_report": "2026-W50",
       "first_seen_date": "2026-12-07"
     }

@@ -1,0 +1,98 @@
+{
+  "schema": "rss-weekly/1",
+  "id": "2026-W51",
+  "week_start": "2026-12-14",
+  "week_end": "2026-12-20",
+  "generated_at": "2026-12-21T12:01:04.806495519+08:00",
+  "opml": "https://raw.githubusercontent.com/NoSugarCoffee/rss-feeds/main/feeds.opml",
+  "groups": [
+    {
+      "category": "Blogs",
+      "items": [
+        {
+          "title": "14 CVEs an hour, every hour, all year!",
+          "url": "https://sourcegraph.com/blog/14-cves-an-hour",
+          "source": "Sourcegraph Blog",
+          "published_at": "2026-12-18T08:00:00+08:00",
+          "summary_zh": "2026 年新增超过 11.8 万个 CVE，文章演示如何借助 Deep Search 与 Agentic Batch Changes 从漏洞警报一路推进到跨所有受影响仓库的修复 PR。"
+        },
+        {
+          "title": "Owning the story and outsourcing visuals to AI",
+          "url": "https://martinfowler.com/articles/never-send-slides/owning-the-story.html",
+          "source": "Martin Fowler",
+          "published_at": "2026-12-17T22:36:00+08:00",
+          "summary_zh": "作者主张先打磨好演讲的叙事与脚本，再让 AI 生成幻灯片和视频等视觉内容；缺乏叙事约束的一次式生成只会产出空泛冗长的平庸作品。"
+        },
+        {
+          "title": "Can shell-escaped PHP input run commands? Find CVE-2026-128988 in your code",
+          "url": "https://sourcegraph.com/blog/escape2shell-cve-2026-128988-find-php-shell-escaping",
+          "source": "Sourcegraph Blog",
+          "published_at": "2026-12-17T08:00:00+08:00",
+          "summary_zh": "PHP 在 2026 年 12 月版本中修复了关键的 shell 转义绕过漏洞，文章教你排查仍在使用旧运行时、以及将请求数据传入 shell 命令或 mail()/mb_send_mail() 的代码。"
+        },
+        {
+          "title": "CISA says this 2025 Next.js bypass is being exploited. Find CVE-2025-29927 in your code",
+          "url": "https://sourcegraph.com/blog/nextjs-cve-2025-29927-find-middleware-bypass",
+          "source": "Sourcegraph Blog",
+          "published_at": "2026-12-17T08:00:00+08:00",
+          "summary_zh": "CISA 已将该 Next.js 中间件绕过漏洞列入在野利用名单，文章指导你找出仍运行受影响版本、且仅依赖 middleware 做防护的应用并尽快升级。"
+        },
+        {
+          "title": "Does your app run Node.js 26? Find CVE-2026-143945 across your repos",
+          "url": "https://sourcegraph.com/blog/nodejs-cve-2026-143945-find-node-26-apps",
+          "source": "Sourcegraph Blog",
+          "published_at": "2026-12-17T08:00:00+08:00",
+          "summary_zh": "Node.js 26 在 26.15.1 之前的所有版本均受一个严重的 JSON.parse() 漏洞影响，文章教你定位仓库中的 Node 26 版本锁定并及时升级。"
+        },
+        {
+          "title": "Fragments: December 15",
+          "url": "https://martinfowler.com/fragments/2026-12-15.html",
+          "source": "Martin Fowler",
+          "published_at": "2026-12-15T22:29:00+08:00",
+          "summary_zh": "Martin Fowler 分享在印度瑞诗凯诗举行的 Thoughtworks 软件开发未来研讨会的见闻，聚焦印度企业软件界对 agentic engineering 的讨论纪要。"
+        },
+        {
+          "title": "Avent of TinyGo: compiler, build thyself",
+          "url": "https://dave.cheney.net/2026/12/14/avent-of-tinygo-selfhosting",
+          "source": "Dave Cheney",
+          "published_at": "2026-12-14T13:25:30+08:00",
+          "summary_zh": "Dave Cheney 宣布 TinyGo 编译器已能在 Linux 和 Mac 上用自身编译自身（自举），呼应 Ken Thompson 关于编译器可信度的经典论文，仅剩少量补丁待处理。"
+        }
+      ]
+    },
+    {
+      "category": "Labs",
+      "items": [
+        {
+          "title": "Progress on FlashProve: New features and improved efficiency",
+          "url": "https://www.anthropic.com/research/progress-on-flashprove",
+          "source": "Anthropic Research",
+          "published_at": "2026-12-17T08:00:00+08:00",
+          "summary_zh": "Anthropic 更新开源研究原型 FlashProve，用于验证 AI 服务商的回复与其承诺的模型一致，新版本带来更快的证明器、更长上下文、架构隐藏等改进。"
+        },
+        {
+          "title": "Introducing Claude Conjectures",
+          "url": "https://www.anthropic.com/research/",
+          "source": "Anthropic Research",
+          "published_at": "2026-12-17T08:00:00+08:00",
+          "summary_zh": "Anthropic 介绍其团队借助 Claude 从公开科学数据中挖掘出数万个生物学候选发现，现以开放目录形式发布其中最有前景的构想，并提供总额最高一亿美元的资助供科学家进一步验证研究。"
+        },
+        {
+          "title": "Anthropic Economic Index report: Undercurrents",
+          "url": "https://www.anthropic.com/research/economic-index-december-2026-report",
+          "source": "Anthropic Research",
+          "published_at": "2026-12-15T08:00:00+08:00",
+          "summary_zh": "Anthropic 经济指数报告指出，AI 暴露度更高的美国行业劳动生产率增长更快，但失业率与工资尚未出现明显变化，而职业规划与工作任务已在转变。"
+        },
+        {
+          "title": "Anthropic Economic Index data release: December 2026",
+          "url": "https://www.anthropic.com/research/economic-index-data-release-december-2026",
+          "source": "Anthropic Research",
+          "published_at": "2026-12-15T08:00:00+08:00",
+          "summary_zh": "Anthropic 宣布经济指数数据改为每月发布，方便研究者、政策制定者与公众持续追踪 AI 使用变化，本次发布覆盖截至 2026 年 10 月的数据。"
+        }
+      ]
+    }
+  ],
+  "failed_feeds": []
+}
